@@ -1,0 +1,25 @@
+# ─── Core ML & Detection ───────────────────────────────────────────────────────
+ultralytics>=8.0.0          # YOLOv8n model + training utilities
+torch>=2.1.0                # PyTorch — GPU inference engine
+torchvision>=0.16.0         # Image transforms used by PyTorch
+
+# ─── Computer Vision ───────────────────────────────────────────────────────────
+opencv-python>=4.8.0        # Video capture, frame processing, annotation
+pillow>=10.0.0              # Image loading helpers
+
+# ─── Tracking ──────────────────────────────────────────────────────────────────
+supervision>=0.19.0         # ByteTrack wrapper + annotation utilities
+
+# ─── Dashboard & Charts ────────────────────────────────────────────────────────
+streamlit>=1.32.0           # Web dashboard framework
+plotly>=5.18.0              # Interactive charts
+
+# ─── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy>=2.0.0           # SQLite ORM layer
+
+# ─── System Metrics ────────────────────────────────────────────────────────────
+psutil>=5.9.0               # CPU, RAM usage
+gputil>=1.4.0               # NVIDIA GPU usage
+
+# ─── Utilities ─────────────────────────────────────────────────────────────────
+numpy>=1.24.0               # Array operations

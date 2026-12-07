@@ -1,0 +1,40 @@
+# Virtual environments
+.env/
+venv/
+env/
+
+# Model weights (too large for GitHub — auto-downloaded on first run)
+models/*.pt
+models/*.onnx
+
+# Database (local data, not shared)
+data/*.db
+data/*.sqlite
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Pytest cache
+.pytest_cache/
+.cache/
+
+# Temp files created by the app
+edgeai_*.mp4
+edgeai_*.avi
+edgeai_*.mov
+
+# IDE / OS files
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
